@@ -1,0 +1,27 @@
+site_name: Стайлгайд учебной документации
+site_url: https://namil27.github.io/style-guide-project/
+repo_url: https://github.com/Namil27/style-guide-project
+site_description: Правила русскоязычной технической документации учебных проектов
+use_directory_urls: true
+theme:
+  name: mkdocs
+  locale: ru
+nav:
+  - Главная: index.md
+  - Стиль изложения: writing-style.md
+  - Орфография: spelling.md
+  - Оформление текста: formatting.md
+  - Markdown: markdown.md
+  - Шаблоны: templates.md
+  - Глоссарий: glossary.md
+  - Примеры:
+      - README проекта: examples/project-readme.md
+      - Локальная сборка: examples/local-build.md
+  - Источники: sources.md
+validation:
+  nav:
+    omitted_files: warn
+  links:
+    not_found: warn
+    unrecognized_links: warn
+    anchors: warn
