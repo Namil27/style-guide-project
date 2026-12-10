@@ -13,6 +13,7 @@ nav:
   - Оформление текста: formatting.md
   - Markdown: markdown.md
   - Шаблоны: templates.md
+  - Доступность текста: accessibility.md
   - Глоссарий: glossary.md
   - Примеры:
       - README проекта: examples/project-readme.md
